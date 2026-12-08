@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101c1d">
+<title>Shopping bag — SpritzSnap</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="shop.css">
+<script src="catalog.js" defer></script>
+<script src="cart.js" defer></script>
+<script src="bag.js" defer></script>
+  <link rel="stylesheet" href="advisor.css">
+  <script src="advisor-answers.js" defer></script>
+  <script src="advisor.js" defer></script>
+</head>
+<body class="shop-page">
+<a class="skip" href="#shop-main">Skip to bag</a>
+<header class="header shop-header wrap">
+  <a class="brand" href="./" aria-label="SpritzSnap home"><span class="spark" aria-hidden="true">✳</span>spritz<span>snap</span></a>
+  <nav aria-label="Main navigation">
+    <a href="collection.html#machines">Machines</a>
+    <a href="collection.html#packaging">Packaging</a>
+    <a href="guide.html">Buyer’s guide</a>
+  </nav>
+  <a class="bag-link" href="bag.html" aria-current="page">Bag <span class="bag-count" data-bag-count>0</span></a>
+</header>
+<main class="shop-main wrap" id="shop-main">
+  <div class="shop-heading">
+    <h1>Shopping bag.</h1>
+    <a class="shop-return" href="collection.html#machines">Continue browsing</a>
+  </div>
+  <noscript><p>Enable JavaScript to access your shopping bag.</p></noscript>
+  <div class="shop-empty" id="bag-empty" hidden>
+    <h2 id="bag-empty-title">Your bag is empty.</h2>
+    <p id="bag-empty-message">Explore the collection to add diffusers.</p>
+    <a class="button" id="bag-browse" href="collection.html#machines">Browse machines</a>
+  </div>
+  <div class="shop-layout" id="bag-layout" hidden>
+    <ul class="shop-list" id="bag-items" aria-label="Bag items"></ul>
+    <aside class="shop-panel" aria-labelledby="bag-summary">
+      <h2 id="bag-summary">Bag summary</h2>
+      <dl class="shop-totals">
+        <div><dt>Models</dt><dd id="bag-models"></dd></div>
+        <div><dt>Total quantity</dt><dd id="bag-quantity"></dd></div>
+      </dl>
+      <p>Prepare a quote request with these models and quantities.</p>
+      <a class="button" href="checkout.html">Continue to quote checkout</a>
+    </aside>
+  </div>
+  <p class="shop-status" id="bag-status" role="status"></p>
+</main>
+<footer class="footer wrap">
+  <a class="brand" href="./" aria-label="SpritzSnap home"><span class="spark" aria-hidden="true">✳</span>spritz<span>snap</span></a>
+  <nav aria-label="Footer navigation"><a href="collection.html#machines">Machines</a><a href="collection.html#packaging">Packaging</a></nav>
+</footer>
+</body>
+</html>

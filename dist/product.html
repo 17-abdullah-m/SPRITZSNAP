@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explore a SpritzSnap diffuser and add it to your shopping bag.">
+<meta name="theme-color" content="#101f1c">
+<title>Diffuser — SpritzSnap</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="product.css">
+<script src="catalog.js" defer></script>
+<script src="cart.js" defer></script>
+<script src="product.js" defer></script>
+  <link rel="stylesheet" href="advisor.css">
+  <script src="advisor-answers.js" defer></script>
+  <script src="advisor.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#product">Skip to product</a>
+<header class="header shop-header wrap">
+  <a class="brand" href="./" aria-label="SpritzSnap home"><span class="spark" aria-hidden="true">✳</span>spritz<span>snap</span></a>
+  <nav aria-label="Main navigation">
+    <a href="collection.html#machines">Machines</a>
+    <a href="collection.html#packaging">Packaging</a>
+    <a href="guide.html">Buyer’s guide</a>
+  </nav>
+  <a class="bag-link" href="bag.html">Bag <span class="bag-count" data-bag-count>0</span></a>
+</header>
+<main class="product-page wrap" id="product">
+  <a class="product-back" href="collection.html#machines">Back to machines</a>
+  <div class="product-view" hidden>
+    <figure class="product-stage"><img id="model-image" alt=""></figure>
+    <div class="product-summary">
+      <p class="eyebrow" id="model-category"></p>
+      <h1 id="model-title"></h1>
+      <p class="model-purchase-note">Add this model to your bag to prepare a quote request.</p>
+      <form id="add-to-bag" class="add-form">
+        <div class="quantity-field">
+          <label for="model-quantity">Quantity</label>
+          <input id="model-quantity" type="number" min="1" step="1" inputmode="numeric" value="1" required>
+        </div>
+        <button type="submit" class="button">Add to bag</button>
+      </form>
+      <p id="add-status" class="add-status" role="status"></p>
+      <div class="product-actions">
+        <a href="bag.html" class="outline">View bag</a>
+        <a id="model-packaging" href="collection.html#packaging" class="outline">Preview packaging</a>
+      </div>
+    </div>
+  </div>
+  <section class="related-models" hidden aria-labelledby="related-title">
+    <h2 id="related-title">More in this category</h2>
+    <div id="related-grid"></div>
+  </section>
+  <section class="product-missing" hidden>
+    <h1>Model unavailable</h1>
+    <p>Choose a model from the SpritzSnap catalog.</p>
+    <a class="button" href="collection.html#machines">Browse machines</a>
+  </section>
+  <noscript>Enable JavaScript to see the details for this machine.</noscript>
+</main>
+<footer class="footer wrap">
+  <a class="brand" href="./" aria-label="SpritzSnap home"><span class="spark" aria-hidden="true">✳</span>spritz<span>snap</span></a>
+  <nav aria-label="Footer navigation"><a href="guide.html">Buyer’s guide</a><a href="collection.html#reviews">Reviews</a><a href="bag.html">Bag</a></nav>
+</footer>
+</body>
+</html>

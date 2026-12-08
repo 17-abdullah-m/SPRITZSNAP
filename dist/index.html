@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explore the SpritzSnap scent diffuser collection for interiors, commercial spaces, and cars.">
+<meta name="theme-color" content="#101c1d">
+<title>SpritzSnap — Scent for every space</title>
+<link rel="stylesheet" href="style.css">
+<script src="catalog.js" defer></script>
+<script src="cart.js" defer></script>
+<script src="intro.js" defer></script>
+  <link rel="stylesheet" href="advisor.css">
+  <script src="advisor-answers.js" defer></script>
+  <script src="advisor.js" defer></script>
+</head>
+<body class="landing-page">
+  <main class="storefront" aria-labelledby="storefront-title">
+    <div class="storefront-scenes" aria-hidden="true">
+      <img class="storefront-image is-current" src="assets/studio.webp" alt="" fetchpriority="high">
+      <img class="storefront-image" src="assets/scene-home.webp" alt="">
+      <img class="storefront-image" src="assets/scene-car.webp" alt="">
+    </div>
+    <div class="storefront-inner wrap">
+      <div class="storefront-copy">
+        <span class="landing-mark" aria-hidden="true">✳</span>
+        <h1 id="storefront-title">spritz<em>snap</em></h1>
+        <p class="storefront-kicker">Scent for every space</p>
+        <nav class="storefront-links" aria-label="Explore SpritzSnap">
+          <a href="collection.html?category=Car+%26+home#machines">Car &amp; home</a>
+          <a href="collection.html">Diffuser machines</a>
+          <a href="collection.html#packaging">Packaging</a>
+          <a href="collection.html#reviews">Reviews</a>
+        </nav>
+        <nav class="storefront-utilities" aria-label="Shopping tools">
+          <a href="guide.html">Buyer’s guide</a>
+          <a href="bag.html">Bag <span class="bag-count" data-bag-count>0</span></a>
+        </nav>
+      </div>
+      <div class="scene-controls" aria-label="Opening slideshow" role="group" hidden>
+        <button type="button" class="scene-dot" aria-label="Show workspace" aria-pressed="true"></button>
+        <button type="button" class="scene-dot" aria-label="Show home" aria-pressed="false"></button>
+        <button type="button" class="scene-dot" aria-label="Show car" aria-pressed="false"></button>
+        <button type="button" id="scene-play">Pause slideshow</button>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

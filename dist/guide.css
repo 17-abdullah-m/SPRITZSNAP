@@ -1,0 +1,247 @@
+.guide-header nav a[aria-current="page"] {
+  color: #385f38;
+  font-weight: 750;
+}
+
+.guide-header nav a {
+  white-space: nowrap;
+}
+
+.guide-hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 520px;
+  padding: 12px;
+  overflow: hidden;
+  border-radius: clamp(18px, 3vw, 32px);
+  background: radial-gradient(ellipse at 0 0, #274337, var(--dark) 62%);
+  color: #f7faef;
+}
+
+.guide-hero-copy {
+  align-self: center;
+  padding: clamp(24px, 5vw, 74px);
+}
+
+.guide-hero h1 {
+  font-size: clamp(3rem, 6.5vw, 7rem);
+}
+
+.guide-hero h1 em {
+  display: block;
+  color: #d6efbe;
+}
+
+.guide-hero .eyebrow > span {
+  background: #d6efbe;
+}
+
+.guide-intro {
+  color: #d8e4d6;
+  max-width: 37ch;
+  margin-bottom: 26px;
+}
+
+.guide-hero-photo {
+  display: grid;
+  align-items: stretch;
+  overflow: hidden;
+  border-radius: clamp(12px, 2.5vw, 23px);
+}
+
+.guide-hero-photo img {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+  object-position: 50% 72%;
+}
+
+.guide-section {
+  padding-block: clamp(52px, 7vw, 105px);
+  scroll-margin-top: 24px;
+}
+
+.guide-section-heading {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: end;
+  gap: 14px 26px;
+  margin-bottom: 25px;
+}
+
+.guide-section h2,
+.guide-section-heading p,
+.guide-quote h2 {
+  margin-bottom: 0;
+}
+
+.guide-section-heading p {
+  max-width: 53ch;
+  color: var(--muted);
+}
+
+.guide-categories {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.guide-card {
+  display: grid;
+  grid-template-columns: 72px minmax(0, 1fr);
+  align-items: start;
+  gap: 16px;
+  padding: clamp(16px, 2.2vw, 26px);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: #fff;
+  transition: transform .32s ease, border-color .32s ease, box-shadow .32s ease;
+}
+
+.guide-card:is(:hover, :focus-within) {
+  border-color: #9ab18d;
+  box-shadow: 0 12px 28px #19372b12;
+}
+
+.guide-card img {
+  width: 72px;
+  height: 82px;
+  border-radius: 10px;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+
+.guide-card h3 {
+  margin: 0 0 .35rem;
+  font-size: 1.05rem;
+  line-height: 1.25;
+}
+
+.guide-card p {
+  margin-bottom: .65rem;
+  color: var(--muted);
+  font-size: .94rem;
+}
+
+.guide-model,
+.guide-quote a {
+  font-size: .95rem;
+  font-weight: 690;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.guide-card h3 a:hover {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.guide-quote {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .85fr);
+  align-items: center;
+  gap: clamp(18px, 4vw, 55px);
+  padding: clamp(22px, 5vw, 65px);
+  border: 1px solid #d8e7cd;
+  border-radius: 24px;
+  background: #e9f0e1;
+}
+
+.guide-quote h2 {
+  font-size: clamp(2.45rem, 4.5vw, 4.6rem);
+}
+
+.guide-quote p {
+  margin: .85rem 0 0;
+  color: #3e5348;
+}
+
+.guide-quote ol {
+  margin: 0;
+  padding-inline-start: 1.3rem;
+}
+
+.guide-quote li {
+  padding-inline-start: .45rem;
+}
+
+.guide-quote li + li {
+  margin-top: .65rem;
+}
+
+.guide-quote li::marker {
+  color: #446c40;
+  font-weight: 750;
+}
+
+@media (max-width: 1050px) {
+  .guide-categories {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 730px) {
+  .guide-hero {
+    grid-template-columns: minmax(0, 1fr);
+    min-height: 0;
+  }
+
+  .guide-hero-copy {
+    padding: 24px 13px 29px;
+  }
+
+  .guide-hero-photo img {
+    max-height: 290px;
+  }
+
+  .guide-section-heading,
+  .guide-quote {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 580px) {
+  .guide-categories {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .guide-hero-copy > * {
+    animation: guide-enter .72s cubic-bezier(.2, .72, .23, 1) both;
+  }
+
+  .guide-hero-copy h1 { animation-delay: .09s; }
+  .guide-hero-copy .guide-intro { animation-delay: .18s; }
+  .guide-hero-copy .button { animation-delay: .27s; }
+
+  .guide-hero-photo img {
+    animation: guide-photo 1.25s cubic-bezier(.2, .72, .23, 1) both;
+  }
+
+  .guide-card:is(:hover, :focus-within) {
+    transform: translateY(-3px);
+  }
+
+  @supports (animation-timeline: view()) {
+    .guide-card {
+      animation: guide-enter linear both;
+      animation-timeline: view();
+      animation-range: entry 4% cover 25%;
+    }
+
+    .guide-card:focus-within {
+      animation: none;
+    }
+  }
+}
+
+@keyframes guide-enter {
+  from { opacity: 0; translate: 0 13px; }
+  to { opacity: 1; translate: 0 0; }
+}
+
+@keyframes guide-photo {
+  from { opacity: .75; scale: 1.045; }
+  to { opacity: 1; scale: 1; }
+}

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101c1d">
+<title>Quote checkout — SpritzSnap</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="shop.css">
+<script src="catalog.js" defer></script>
+<script src="cart.js" defer></script>
+<script src="checkout.js" defer></script>
+  <link rel="stylesheet" href="advisor.css">
+  <script src="advisor-answers.js" defer></script>
+  <script src="advisor.js" defer></script>
+</head>
+<body class="shop-page">
+<a class="skip" href="#shop-main">Skip to checkout</a>
+<header class="header shop-header wrap">
+  <a class="brand" href="./" aria-label="SpritzSnap home"><span class="spark" aria-hidden="true">✳</span>spritz<span>snap</span></a>
+  <nav aria-label="Main navigation">
+    <a href="collection.html#machines">Machines</a>
+    <a href="collection.html#packaging">Packaging</a>
+    <a href="guide.html">Buyer’s guide</a>
+  </nav>
+  <a class="bag-link" href="bag.html">Bag <span class="bag-count" data-bag-count>0</span></a>
+</header>
+<main class="shop-main wrap" id="shop-main">
+  <div class="shop-heading">
+    <h1>Quote checkout.</h1>
+    <a class="shop-return" href="bag.html">Back to bag</a>
+  </div>
+  <noscript><p>Enable JavaScript to prepare your quote request.</p></noscript>
+  <div class="shop-empty" id="checkout-empty" hidden>
+    <h2 id="checkout-empty-title">Your bag is empty.</h2>
+    <p id="checkout-empty-message">Add at least one model to prepare a quote request.</p>
+    <a class="button" href="collection.html#machines">Browse machines</a>
+  </div>
+  <div class="shop-layout" id="checkout-layout" hidden>
+    <section class="shop-checkout-list" aria-labelledby="quote-items-title">
+      <h2 id="quote-items-title">Quote summary</h2>
+      <ul class="shop-list" id="quote-items"></ul>
+    </section>
+    <aside class="shop-panel" aria-labelledby="quote-title">
+      <h2 id="quote-title">Your quote request</h2>
+      <p>Download a list of your selected models and quantities to share when requesting pricing.</p>
+      <dl class="shop-totals">
+        <div><dt>Models</dt><dd id="quote-models"></dd></div>
+        <div><dt>Total quantity</dt><dd id="quote-quantity"></dd></div>
+      </dl>
+      <button class="button" id="quote-download" type="button">Download quote request</button>
+    </aside>
+  </div>
+  <p class="shop-status" id="checkout-status" role="status"></p>
+</main>
+<footer class="footer wrap">
+  <a class="brand" href="./" aria-label="SpritzSnap home"><span class="spark" aria-hidden="true">✳</span>spritz<span>snap</span></a>
+  <nav aria-label="Footer navigation"><a href="collection.html#machines">Machines</a><a href="collection.html#packaging">Packaging</a></nav>
+</footer>
+</body>
+</html>

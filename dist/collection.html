@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explore the SpritzSnap scent diffuser collection for interiors, commercial spaces, and cars.">
+<meta name="theme-color" content="#101c1d">
+<title>Diffuser collection — SpritzSnap</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="reviews.css">
+<script src="catalog.js" defer></script>
+<script src="cart.js" defer></script>
+<script src="app.js" defer></script>
+<script src="reviews.js" defer></script>
+  <link rel="stylesheet" href="advisor.css">
+  <script src="advisor-answers.js" defer></script>
+  <script src="advisor.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#machines">Skip to machines</a>
+<header class="header shop-header wrap">
+  <a class="brand" href="./" aria-label="SpritzSnap home"><span class="spark" aria-hidden="true">✳</span>spritz<span>snap</span></a>
+  <nav aria-label="Main navigation"><a href="#machines">Machines</a><a href="#packaging">Packaging</a><a href="#reviews">Reviews</a><a href="guide.html">Buyer’s guide</a></nav>
+  <a class="bag-link" href="bag.html">Bag <span class="bag-count" data-bag-count>0</span></a>
+</header>
+<main>
+  <nav class="space-picker wrap" aria-label="Browse diffuser categories" data-reveal>
+    <a href="#machines" data-category="Small spaces"><img src="assets/hz-1203.webp" alt="" loading="lazy"><span>Small spaces</span></a>
+    <a href="#machines" data-category="Medium spaces"><img src="assets/hs-2001.webp" alt="" loading="lazy"><span>Medium spaces</span></a>
+    <a href="#machines" data-category="Large spaces"><img src="assets/hz-5001.webp" alt="" loading="lazy"><span>Large spaces</span></a>
+    <a href="#machines" data-category="Car &amp; home"><img src="assets/gas-50n.webp" alt="" loading="lazy"><span>Car &amp; home</span></a>
+    <a href="#machines" data-category="Smart series"><img src="assets/gas-301hf.webp" alt="" loading="lazy"><span>Smart series</span></a>
+    <a href="#machines" data-category="Commercial displays"><img src="assets/isk-18.webp" alt="" loading="lazy"><span>Commercial displays</span></a>
+  </nav>
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <p class="eyebrow"><span></span> SPACE SCENTING SYSTEMS</p>
+      <h1 id="hero-title"><span>Explore our</span> <em>diffusers.</em></h1>
+      <div class="hero-actions"><a class="button" href="#machines">Browse machines</a><a class="hero-secondary" href="#packaging">Explore packaging</a></div>
+    </div>
+    <section class="showcase" aria-label="Featured diffusers">
+      <div class="showcase-stage">
+        <span class="showcase-kicker">Featured diffusers</span>
+        <span class="showcase-orbit" aria-hidden="true"></span>
+        <img id="showcase-image" src="assets/gas-301hf.webp" alt="GAS-301HF diffuser" loading="lazy">
+      </div>
+      <div class="showcase-bar">
+        <div aria-live="polite" aria-atomic="true">
+          <span id="showcase-category">Smart series</span>
+          <strong id="showcase-name">GAS-301HF</strong>
+        </div>
+        <button id="showcase-details" type="button" class="showcase-details" hidden>View details</button>
+      </div>
+      <div id="showcase-options" class="showcase-options" role="group" aria-label="Choose a featured diffuser" hidden></div>
+    </section>
+  </section>
+  <section id="machines" class="collection wrap" aria-labelledby="collection-title">
+    <p class="eyebrow" data-reveal><span></span> THE COLLECTION</p>
+    <div class="section-title" data-reveal>
+      <h2 id="collection-title">Find your diffuser.</h2>
+      <div class="catalog-inputs">
+        <label class="search"><span class="sr-only">Search by model</span><input id="search" type="search" placeholder="Search by model"></label>
+        <label class="sort"><span class="sr-only">Sort by</span><select id="sort-models">
+          <option value="featured">Featured first</option>
+          <option value="ascending">Model A to Z</option>
+          <option value="descending">Model Z to A</option>
+        </select></label>
+      </div>
+    </div>
+    <div class="catalog-toolbar" data-reveal><div class="filters" id="filters" aria-label="Filter by category"></div>
+    <p id="results" class="catalog-count" aria-live="polite"></p></div>
+    <div class="grid" id="grid"></div>
+    <button id="more" class="outline more" type="button">Show more models</button>
+    <noscript>Enable JavaScript to browse the machine catalog.</noscript>
+  </section>
+  <section id="packaging" class="pack" aria-labelledby="pack-title">
+    <div class="pack-content" data-reveal>
+      <p class="eyebrow"><span></span> SPRITZSNAP PACKAGING</p>
+      <h2 id="pack-title">A first impression<br> in every box.</h2>
+      <p>Our packaging concept pairs a matte green carton with a mint label and a clear model name.</p>
+      <label for="pack-model">Preview a model label</label>
+      <select id="pack-model"></select>
+    </div>
+    <div class="pack-display" data-reveal role="img" aria-label="SpritzSnap diffuser carton and mint product label concept">
+      <div class="carton">
+        <span class="carton-brand">✳ spritzsnap</span>
+        <div class="carton-art" aria-hidden="true"></div>
+        <div class="carton-label"><span>SCENT DIFFUSER</span><strong id="pack-code">GAS-301HF</strong></div>
+      </div>
+      <div class="label-card"><span>✳ spritzsnap</span><strong id="label-code">GAS-301HF</strong><small>SCENT DIFFUSER</small></div>
+    </div>
+  </section>
+  <section id="reviews" class="reviews wrap" aria-labelledby="reviews-title" data-reveal>
+    <div id="review-ui"></div>
+    <noscript>Enable JavaScript to leave a review.</noscript>
+  </section>
+</main>
+<footer class="footer wrap">
+  <a class="brand" href="./" aria-label="SpritzSnap home"><span class="spark" aria-hidden="true">✳</span>spritz<span>snap</span></a>
+  <p>Space scenting systems</p>
+  <nav aria-label="Footer navigation"><a href="#machines">Machines</a><a href="#packaging">Packaging</a><a href="#reviews">Reviews</a><a href="guide.html">Buyer’s guide</a></nav>
+</footer>
+<dialog id="details" aria-labelledby="detail-name">
+  <button id="close-detail" class="close" type="button" aria-label="Close model details">×</button>
+  <div class="detail-image"><img id="detail-image" alt=""></div>
+  <div class="detail-copy"><p class="eyebrow" id="detail-category"></p><h2 id="detail-name"></h2><div class="detail-actions"><a id="detail-product" class="button" href="#machines">View product</a><button id="detail-pack" class="outline" type="button">Preview branded packaging</button></div></div>
+</dialog>
+</body>
+</html>

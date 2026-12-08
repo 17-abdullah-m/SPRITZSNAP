@@ -1,0 +1,192 @@
+.advisor {
+  position: fixed;
+  right: max(18px, env(safe-area-inset-right));
+  bottom: max(18px, env(safe-area-inset-bottom));
+  z-index: 15;
+  display: grid;
+  gap: 9px;
+  justify-items: end;
+}
+
+body:has(.advisor) > .footer {
+  padding-bottom: max(80px, calc(62px + env(safe-area-inset-bottom)));
+}
+
+.advisor-launch {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid #a4bd9a;
+  border-radius: 99px;
+  color: #eff7ed;
+  background: #152d25;
+  padding: 11px 17px;
+  min-height: 47px;
+  font-size: .94rem;
+  font-weight: 700;
+  box-shadow: 0 9px 22px #071a1a38;
+  transition: transform .36s var(--ease-out), background-color .3s var(--ease-out);
+}
+
+.advisor-launch span {
+  color: var(--mint);
+  font-size: 1.2rem;
+  line-height: 1;
+}
+
+.advisor-launch:hover { background: #294b3c; transform: translateY(-2px); }
+
+.advisor-panel {
+  width: min(390px, calc(100vw - 36px));
+  max-height: min(560px, calc(100dvh - 88px));
+  min-height: 0;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto auto;
+  border: 1px solid #c3d3c6;
+  border-radius: 20px;
+  overflow: hidden;
+  background: #f8faf4;
+  color: var(--ink);
+  box-shadow: 0 20px 55px #071a1a4d;
+  animation: advisor-open .38s var(--ease-out) both;
+}
+
+.advisor-header {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 11px;
+  align-items: center;
+  padding: 13px;
+  color: #f2f8ed;
+  background: #163025;
+}
+
+.advisor-mark {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  color: #173129;
+  background: var(--mint);
+  font-size: 1.25rem;
+}
+
+.advisor-header h2 {
+  font: 650 1.06rem/1.25 Inter, "Aptos", system-ui, sans-serif;
+  letter-spacing: -.015em;
+  margin: 0;
+}
+
+.advisor-header h2:focus { outline: none; }
+.advisor-header p { margin: 2px 0 0; color: #d5e7d7; font-size: .875rem; }
+
+.advisor-close {
+  border: 1px solid #789487;
+  border-radius: 50%;
+  width: 37px;
+  height: 37px;
+  background: transparent;
+  color: #f2f8ed;
+  font-size: 1.4rem;
+  line-height: 1;
+  transition: background-color .27s var(--ease-out);
+}
+
+.advisor-close:hover { background: #3b574a; }
+.advisor-close:focus-visible { outline-color: var(--mint); }
+
+.advisor-log {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  min-height: min(210px, 32vh);
+  padding: 13px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.advisor-message {
+  flex: 0 0 auto;
+  width: fit-content;
+  max-width: 94%;
+  padding: 9px 12px;
+  border-radius: 13px;
+  overflow-wrap: anywhere;
+  animation: advisor-open .34s var(--ease-out) both;
+}
+
+.advisor-message p { margin: 0; }
+.advisor-reply { background: #e9f0e6; }
+.advisor-visitor { align-self: flex-end; background: #25473a; color: #f4faf2; }
+.advisor-message ul { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 1px; }
+.advisor-message a { display: block; padding: 3px 0; color: #2c5e44; font-weight: 650; text-decoration: underline; text-underline-offset: 3px; }
+.advisor-message a:hover { color: #173d2a; }
+
+.advisor-prompts {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  overflow-x: auto;
+  padding: 6px 12px 10px;
+}
+
+.advisor-prompts button {
+  padding: 5px 8px;
+  border: 1px solid #b0c2b1;
+  border-radius: 99px;
+  background: transparent;
+  color: #294e3f;
+  font-size: .875rem;
+  white-space: nowrap;
+  transition: background-color .3s var(--ease-out);
+}
+
+.advisor-prompts button:hover { background: #e4efdf; }
+.advisor-prompts button:focus-visible { outline-offset: 0; }
+
+.advisor-form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 7px;
+  padding: 11px;
+  border-top: 1px solid #dde6da;
+}
+
+.advisor-form input,
+.advisor-form button {
+  min-height: 43px;
+  border-radius: 8px;
+}
+
+.advisor-form input {
+  min-width: 0;
+  padding: 7px 10px;
+  border: 1px solid #adbfb1;
+  color: var(--ink);
+  background: white;
+}
+
+.advisor-form button {
+  padding: 7px 13px;
+  border: 0;
+  color: #132b24;
+  background: var(--mint);
+  font-weight: 700;
+  transition: background-color .3s var(--ease-out);
+}
+
+.advisor-form button:hover { background: #e5ffbc; }
+
+@keyframes advisor-open {
+  from { opacity: 0; translate: 0 7px; }
+  to { opacity: 1; translate: 0 0; }
+}
+
+@media (max-height: 520px) {
+  .advisor-log { min-height: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .advisor-launch:hover { transform: none; }
+}
